@@ -1,0 +1,3 @@
+[submodule "Complex/1_first/Complex/1_first/getting-started-app"]
+	path = Complex/1_first/Complex/1_first/getting-started-app
+	url = https://github.com/docker/getting-started-app
