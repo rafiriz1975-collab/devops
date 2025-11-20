@@ -1,0 +1,2 @@
+https://github.com/RUH1P4RV33N/SimonSays
+*.html,*.js,*.css

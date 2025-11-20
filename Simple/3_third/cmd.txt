@@ -1,0 +1,78 @@
+Start on main (or main/master depending on your repo)
+# ensure you're on the default branch and up-to-date
+git checkout main
+git pull origin main
+
+2) Create the feature branch (use your command)
+git branch feature-1        # create branch
+git checkout feature-1      # switch to the new branch
+# alternative single-command: git switch -c feature-1
+
+3) Work on changes
+
+Edit files (e.g., the HTML form), test locally.
+
+Stage and commit:
+
+git add path/to/changed-file.html
+git commit -m "feat: add improved event registration form with gender/languages and preview"
+
+4) Push branch to GitHub
+git push -u origin feature-1
+
+
+-u sets the upstream so future git push/git pull work from this branch.
+
+******************************************************************************
+
+AIM: Practice Source code management on GitHub. Experiment with the source
+code Written in exercise 1.
+Objective: To practice source code management activities such as adding,
+committing, pushing, pulling, branching, merging, and collaboration using GitHub.
+Software Requirements
+     Git installed (https://git-scm.com/downloads)
+     GitHub account (https://github.com/)
+     Code editor (VS Code or any)
+    Procedure
+1. Configure Git (First Time Setup)
+git config --global user.name "Your Name"
+git config --global user.email "your-email@example.com"
+git config --list
+2. Create or Clone Repository
+ Create a new repository on GitHub or
+ Clone an existing repository:
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+3. Initialize Local Repository (If Not Cloned)
+mkdir source-code-management
+cd source-code-management
+git init
+4. Add Source Code Files
+echo "print('Hello DevOps')" > main.py
+git status
+git add main.py
+5. Commit Changes
+git commit -m "Added main.py with Hello DevOps script"
+6. Create and Manage Branches
+git branch feature-branch
+git switch feature-branch
+7. Modify Files and Commit
+echo "print('Feature work added')" >> main.py
+git add main.py
+git commit -m "Updated main.py in feature branch"
+8. Merge Feature Branch into Main Branch
+git switch main
+git merge feature-branch
+9. Connect to GitHub and Push Code
+git remote add origin https://github.com/your-username/your-repo-name.git
+git branch -M main
+git push -u origin main
+10. Pull Updates from GitHub
+git pull origin main
+11. Collaboration Tasks
+     Collaborators clone repository.
+     Create new branches.
+     Make code changes.
+     Push to GitHub.
+     Raise pull requests (PR).
+     Review and merge PRs.
