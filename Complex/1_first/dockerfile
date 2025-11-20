@@ -10,3 +10,10 @@ CMD ["node", "src/index.js"]
 # docker build -t getting-started-app .
 #  docker run -dp 127.0.0.1:3000:3000 getting-started-app
  
+
+
+# python seleniumDockerTest.py 
+# docker compose up --build 
+# docker compose down
+
+https://github.com/Srivaishnavi08/tests
